@@ -1,0 +1,53 @@
+{
+  "name": "@a_jackie_z/packages-updater",
+  "version": "1.1.1",
+  "private": false,
+  "description": "A non-interactive CLI tool to automatically update dependencies, build, and publish npm packages",
+  "type": "module",
+  "main": "./dist/cli.js",
+  "bin": {
+    "packages-updater": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx src/cli.ts",
+    "test": "tsx src/cli.ts process ./ --dry-run"
+  },
+  "keywords": [
+    "npm",
+    "package",
+    "updater",
+    "dependencies",
+    "automation",
+    "cli",
+    "publish",
+    "monorepo"
+  ],
+  "author": "Sang Lu <connect.with.sang@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/a-jackie-z/packages-updater"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "execa": "^9.6.1",
+    "npm-check-updates": "^19.3.2",
+    "ora": "^9.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.0",
+    "tsup": "^8.5.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
